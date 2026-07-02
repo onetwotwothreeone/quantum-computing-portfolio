@@ -1,0 +1,13 @@
+# Local study material — not part of the reviewed portfolio
+STUDY_SHEET_01.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
